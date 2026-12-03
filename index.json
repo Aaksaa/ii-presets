@@ -9,11 +9,12 @@
             "version": "1.0.0",
             "configVersion": 33,
             "path": "presets/komorebi",
-            "updatedAt": "2026-11-21T03:57:32Z",
+            "updatedAt": "2026-12-03T07:20:58Z",
             "wallpaper": "presets/komorebi/wallpaper.jpg",
             "banner": "presets/komorebi/banner.png",
             "screenshots": [
-                "presets/komorebi/screenshots/1-4f5ac9e4.png"
+                "presets/komorebi/screenshots/1-b6cdfdcf.png",
+                "presets/komorebi/screenshots/2-4f5ac9e4.png"
             ]
         }
     ]
