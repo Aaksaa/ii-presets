@@ -3,8 +3,8 @@
     "name": "Komorebi",
     "author": "Aaksaa",
     "description": "",
-    "version": "1.0.0",
-    "configVersion": 33,
+    "version": "1.0.1",
+    "configVersion": 35,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-b6cdfdcf.png",
@@ -12,11 +12,16 @@
     ],
     "changelog": [
         {
+            "version": "1.0.1",
+            "date": "2026-12-24",
+            "notes": "minor"
+        },
+        {
             "version": "1.0.0",
             "date": "2026-11-21",
             "notes": "First release."
         }
     ],
-    "wallpaper": "wallpaper.jpg",
+    "wallpaper": "wallpaper.png",
     "banner": "banner.png"
 }
