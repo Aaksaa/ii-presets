@@ -6,10 +6,10 @@
             "id": "komorebi",
             "name": "Komorebi",
             "description": "",
-            "version": "1.0.1",
-            "configVersion": 35,
+            "version": "1.0.2",
+            "configVersion": 36,
             "path": "presets/komorebi",
-            "updatedAt": "2026-12-24T00:44:28Z",
+            "updatedAt": "2026-12-27T10:53:09Z",
             "wallpaper": "presets/komorebi/wallpaper.png",
             "banner": "presets/komorebi/banner.png",
             "screenshots": [

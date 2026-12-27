@@ -3,14 +3,19 @@
     "name": "Komorebi",
     "author": "Aaksaa",
     "description": "",
-    "version": "1.0.1",
-    "configVersion": 35,
+    "version": "1.0.2",
+    "configVersion": 36,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-b6cdfdcf.png",
         "screenshots/2-4f5ac9e4.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.2",
+            "date": "2026-12-27",
+            "notes": "patch"
+        },
         {
             "version": "1.0.1",
             "date": "2026-12-24",
