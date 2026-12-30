@@ -30,6 +30,20 @@
             "screenshots": [
                 "presets/orbit/screenshots/1-566427a0.png"
             ]
+        },
+        {
+            "id": "aero",
+            "name": "Aero",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 36,
+            "path": "presets/aero",
+            "updatedAt": "2026-12-30T10:36:57Z",
+            "wallpaper": "presets/aero/wallpaper.png",
+            "banner": "presets/aero/banner.png",
+            "screenshots": [
+                "presets/aero/screenshots/1-267d10df.png"
+            ]
         }
     ]
 }

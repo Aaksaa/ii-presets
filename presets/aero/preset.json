@@ -1,0 +1,21 @@
+{
+    "schema": 1,
+    "name": "Aero",
+    "author": "Aaksaa",
+    "description": "",
+    "version": "1.0.0",
+    "configVersion": 36,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-267d10df.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-30",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.png",
+    "banner": "banner.png"
+}
