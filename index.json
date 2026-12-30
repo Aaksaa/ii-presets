@@ -16,6 +16,20 @@
                 "presets/komorebi/screenshots/1-b6cdfdcf.png",
                 "presets/komorebi/screenshots/2-4f5ac9e4.png"
             ]
+        },
+        {
+            "id": "orbit",
+            "name": "Orbit",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 36,
+            "path": "presets/orbit",
+            "updatedAt": "2026-12-30T10:27:17Z",
+            "wallpaper": "presets/orbit/wallpaper.png",
+            "banner": "presets/orbit/banner.png",
+            "screenshots": [
+                "presets/orbit/screenshots/1-566427a0.png"
+            ]
         }
     ]
 }

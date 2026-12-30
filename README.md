@@ -5,6 +5,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 ## Available Presets
 
 - **Komorebi** (`komorebi`, v1.0.2)
+- **Orbit** (`orbit`, v1.0.0)
 
 ## How to Install
 
